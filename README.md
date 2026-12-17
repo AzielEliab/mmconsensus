@@ -121,7 +121,7 @@ Source: `workers/download-tracker/`. Worker name: `mmconsensus-download-tracker`
 
 `/stats` uses display strategy (b): `views_bot = views - views_human` and the same for downloads. Classification method is `ua_denylist + healthcheck_ua` (plus `cf.botManagement.score` when Bot Management is present). Bot score threshold is 30. Human and bot counts start at 0. A pre-split remainder displays as bot. Counters are not reset, sampled, or inflated.
 
-KV binding name: `DOWNLOADS`. Namespace title to create at deploy time: `MMCONSENSUS_DOWNLOADS`. The id in `wrangler.toml` is a placeholder. Do not reuse another product's namespace.
+KV binding name: `DOWNLOADS`. The id in `wrangler.toml` is the live `MMCONSENSUS_DOWNLOADS` namespace (`f6f3de0541734895b3d98e998e97d5a3`). Forks that self-host should create their own KV namespace. Do not reuse another product's namespace.
 
 CORS on tracker responses: `Access-Control-Allow-Origin: *`.
 

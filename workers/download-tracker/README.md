@@ -12,7 +12,7 @@ The archive is the HEURISTIC tally package. This Worker does not call a model.
 
 ## Count
 
-KV binding `DOWNLOADS`. Create a new namespace titled `MMCONSENSUS_DOWNLOADS` and replace the placeholder id in `wrangler.toml` before deploy. Do not reuse another product's namespace id.
+KV binding `DOWNLOADS`. The id in `wrangler.toml` is the live `MMCONSENSUS_DOWNLOADS` namespace (`f6f3de0541734895b3d98e998e97d5a3`). Forks that self-host should create their own KV namespace. Do not reuse another product's namespace id.
 
 Key layout: `mmconsensus|owner|repo|branch|fork`.
 
